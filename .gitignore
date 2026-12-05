@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies and build
+node_modules/
+frontend/dist/
+dist/
+build/
+
+# Database files and backups
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Generated regulatory data
+data/raw/
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Preserve evaluation report
+!data/evaluation/
+!data/evaluation/retrieval_evaluation.json
+
+# Logs and temporary files
+*.log
+logs/
+temp/
+tmp/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test and coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/

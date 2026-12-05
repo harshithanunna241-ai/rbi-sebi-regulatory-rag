@@ -1,0 +1,93 @@
+{
+    "evaluation_type": "Document-level retrieval evaluation",
+    "evaluated_at": "2026-12-05T12:19:29.863204+00:00",
+    "dataset_chunks": 9,
+    "test_cases": 5,
+    "top_k": 5,
+    "mean_precision_at_k": 0.5333,
+    "mean_recall_at_k": 1.0,
+    "mean_reciprocal_rank": 1.0,
+    "results": [
+        {
+            "question": "What is the revised RBI policy repo rate?",
+            "regulator": "RBI",
+            "expected_documents": [
+                "rbi_1"
+            ],
+            "retrieved_documents": [
+                "rbi_1"
+            ],
+            "retrieved_chunk_count": 1,
+            "unique_document_count": 1,
+            "precision_at_k": 1.0,
+            "recall_at_k": 1.0,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "question": "What is the revised framework for exit offers when the sponsor of a REIT changes?",
+            "regulator": "SEBI",
+            "expected_documents": [
+                "sebi_31"
+            ],
+            "retrieved_documents": [
+                "sebi_31",
+                "sebi_32"
+            ],
+            "retrieved_chunk_count": 5,
+            "unique_document_count": 2,
+            "precision_at_k": 0.5,
+            "recall_at_k": 1.0,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "question": "What approval threshold applies to conversion of a private listed InvIT into a public InvIT?",
+            "regulator": "SEBI",
+            "expected_documents": [
+                "sebi_32"
+            ],
+            "retrieved_documents": [
+                "sebi_32",
+                "sebi_31"
+            ],
+            "retrieved_chunk_count": 5,
+            "unique_document_count": 2,
+            "precision_at_k": 0.5,
+            "recall_at_k": 1.0,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "question": "What additional measures strengthen business continuity and disaster recovery for market infrastructure institutions?",
+            "regulator": "SEBI",
+            "expected_documents": [
+                "sebi_33"
+            ],
+            "retrieved_documents": [
+                "sebi_33",
+                "sebi_34",
+                "sebi_32"
+            ],
+            "retrieved_chunk_count": 5,
+            "unique_document_count": 3,
+            "precision_at_k": 0.3333,
+            "recall_at_k": 1.0,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "question": "What technology governance requirements apply to subsidiaries of market infrastructure institutions?",
+            "regulator": "SEBI",
+            "expected_documents": [
+                "sebi_34"
+            ],
+            "retrieved_documents": [
+                "sebi_34",
+                "sebi_33",
+                "sebi_32"
+            ],
+            "retrieved_chunk_count": 5,
+            "unique_document_count": 3,
+            "precision_at_k": 0.3333,
+            "recall_at_k": 1.0,
+            "reciprocal_rank": 1.0
+        }
+    ]
+}
